@@ -1,0 +1,23 @@
+## invalid_test.txt : lexical error cases (one case per line)
+bilal$ Bcount7 = 1;
+bilal$ count25 = 2;
+bilal$ Bx255 = 3;
+bilal$ Bnum01 = 0b1021;
+bilal$ Bnum02 = 0b;
+bilal$ Bnum03 = 0xG5;
+bilal$ Bnum04 = 25.75;
+bilal$ Bnum05 = 45..7;
+bilal$ Bnum06 = 25abc;
+print "this string never ends;
+print "bad escape \q here";
+print "";
+bilal$ Bch09 = 'ab';
+bilal$ Bch10 = '';
+bilal$ Bch11 = '\q';
+Bx12 <~ Bx13;
+Bx14 <~~> Bx15;
+Bx16 ~ Bx17;
+Bx18 ! Bx19;
+Bx20 ? 5;
+Bx21 > Bx22;
+bilal$ foo$ = 1;

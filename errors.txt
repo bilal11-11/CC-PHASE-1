@@ -1,0 +1,2 @@
+Line 51: ERROR -> Invalid Identifier Pattern "Bbad7"
+Line 52: ERROR -> Malformed Number "0b1021"

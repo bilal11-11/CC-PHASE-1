@@ -1,0 +1,11 @@
+========== TOKEN SUMMARY ==========
+Keywords                    : 34
+Identifiers                 : 46
+Numeric literals            : 13
+String/Character literals   : 7
+Boolean literals/constants  : 5
+Operators                   : 37
+Punctuations                : 63
+Comments ignored            : 10
+Lexical errors              : 2
+Lines scanned               : 56

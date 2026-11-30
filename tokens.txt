@@ -1,0 +1,205 @@
+Line 5: KEYWORD -> shuru
+Line 7: KEYWORD -> roll15#
+Line 7: IDENTIFIER -> Bceil99 [Length=7]
+Line 7: ASSIGN_OP -> =
+Line 7: CONST_LIMIT -> LIMIT@
+Line 7: PUNCTUATION -> ;
+Line 8: KEYWORD -> roll15#
+Line 8: IDENTIFIER -> Bcirc06 [Length=7]
+Line 8: ASSIGN_OP -> =
+Line 8: CONST_PI -> PIB#
+Line 8: PUNCTUATION -> ;
+Line 9: KEYWORD -> bilal$
+Line 9: IDENTIFIER -> Bcount00 [Length=8]
+Line 9: ASSIGN_OP -> =
+Line 9: INTEGER -> 0 [Value=0]
+Line 9: PUNCTUATION -> ;
+Line 10: KEYWORD -> bilal$
+Line 10: IDENTIFIER -> Bmask01 [Length=7]
+Line 10: ASSIGN_OP -> =
+Line 10: BINARY -> 0b10110 [Value=22]
+Line 10: PUNCTUATION -> ;
+Line 11: KEYWORD -> bilal$
+Line 11: IDENTIFIER -> Btotal15 [Length=8]
+Line 11: ASSIGN_OP -> =
+Line 11: BINARY -> 0b1111 [Value=15]
+Line 11: PUNCTUATION -> ;
+Line 12: KEYWORD -> bilal$
+Line 12: IDENTIFIER -> Bflag02 [Length=7]
+Line 12: ASSIGN_OP -> =
+Line 12: BOOLEAN -> haan$
+Line 12: PUNCTUATION -> ;
+Line 13: KEYWORD -> bilal$
+Line 13: IDENTIFIER -> Bstop03 [Length=7]
+Line 13: ASSIGN_OP -> =
+Line 13: BOOLEAN -> nahi$
+Line 13: PUNCTUATION -> ;
+Line 14: KEYWORD -> bilal$
+Line 14: IDENTIFIER -> Bgrade07 [Length=8]
+Line 14: ASSIGN_OP -> =
+Line 14: CHAR -> 'A' [Length=1]
+Line 14: PUNCTUATION -> ;
+Line 15: KEYWORD -> bilal$
+Line 15: IDENTIFIER -> Bnewl08 [Length=7]
+Line 15: ASSIGN_OP -> =
+Line 15: CHAR -> '\n' [Length=1]
+Line 15: PUNCTUATION -> ;
+Line 16: KEYWORD -> bilal$
+Line 16: IDENTIFIER -> Bgreet09 [Length=8]
+Line 16: ASSIGN_OP -> =
+Line 16: STRING -> "hello, world\n" [Length=13]
+Line 16: PUNCTUATION -> ;
+Line 19: KEYWORD -> kaam
+Line 19: IDENTIFIER -> Bsum01 [Length=6]
+Line 19: PUNCTUATION -> (
+Line 19: KEYWORD -> int
+Line 19: IDENTIFIER -> Ba01 [Length=4]
+Line 19: PUNCTUATION -> ,
+Line 19: KEYWORD -> int
+Line 19: IDENTIFIER -> Bb02 [Length=4]
+Line 19: PUNCTUATION -> )
+Line 19: MULTI_OP -> =>
+Line 19: KEYWORD -> int
+Line 19: PUNCTUATION -> {
+Line 20: KEYWORD -> bilal$
+Line 20: IDENTIFIER -> Bres03 [Length=6]
+Line 20: ASSIGN_OP -> =
+Line 20: IDENTIFIER -> Ba01 [Length=4]
+Line 20: ARITH_OP -> +
+Line 20: IDENTIFIER -> Bb02 [Length=4]
+Line 20: PUNCTUATION -> ;
+Line 21: KEYWORD -> return
+Line 21: IDENTIFIER -> Bres03 [Length=6]
+Line 21: PUNCTUATION -> ;
+Line 22: PUNCTUATION -> }
+Line 24: KEYWORD -> kaam
+Line 24: IDENTIFIER -> Bshow02 [Length=7]
+Line 24: PUNCTUATION -> (
+Line 24: PUNCTUATION -> )
+Line 24: MULTI_OP -> =>
+Line 24: KEYWORD -> void
+Line 24: PUNCTUATION -> {
+Line 25: KEYWORD -> print
+Line 25: STRING -> "Tab\there \"quoted\" and back\\slash" [Length=32]
+Line 25: PUNCTUATION -> ;
+Line 26: KEYWORD -> print
+Line 26: CHAR -> 'x' [Length=1]
+Line 26: PUNCTUATION -> ;
+Line 27: PUNCTUATION -> }
+Line 30: KEYWORD -> if
+Line 30: PUNCTUATION -> (
+Line 30: IDENTIFIER -> Bcount00 [Length=8]
+Line 30: REL_OP -> <
+Line 30: IDENTIFIER -> Bceil99 [Length=7]
+Line 30: PUNCTUATION -> )
+Line 30: PUNCTUATION -> {
+Line 31: IDENTIFIER -> Bcount00 [Length=8]
+Line 31: ASSIGN_OP -> =
+Line 31: IDENTIFIER -> Bcount00 [Length=8]
+Line 31: ARITH_OP -> +
+Line 31: INTEGER -> 1 [Value=1]
+Line 31: PUNCTUATION -> ;
+Line 32: PUNCTUATION -> }
+Line 32: KEYWORD -> else
+Line 32: PUNCTUATION -> {
+Line 33: IDENTIFIER -> Bcount00 [Length=8]
+Line 33: ASSIGN_OP -> =
+Line 33: INTEGER -> 0 [Value=0]
+Line 33: PUNCTUATION -> ;
+Line 34: PUNCTUATION -> }
+Line 35: KEYWORD -> if
+Line 35: PUNCTUATION -> (
+Line 35: IDENTIFIER -> Bmask01 [Length=7]
+Line 35: REL_OP -> <
+Line 35: IDENTIFIER -> Btotal15 [Length=8]
+Line 35: PUNCTUATION -> )
+Line 35: PUNCTUATION -> {
+Line 35: IDENTIFIER -> Bflag02 [Length=7]
+Line 35: ASSIGN_OP -> =
+Line 35: BOOLEAN -> nahi$
+Line 35: PUNCTUATION -> ;
+Line 35: PUNCTUATION -> }
+Line 36: KEYWORD -> lalib
+Line 36: PUNCTUATION -> (
+Line 36: IDENTIFIER -> Bstop03 [Length=7]
+Line 36: REL_OP -> <
+Line 36: IDENTIFIER -> Bflag02 [Length=7]
+Line 36: PUNCTUATION -> )
+Line 36: PUNCTUATION -> {
+Line 36: KEYWORD -> print
+Line 36: STRING -> "flag ordering" [Length=13]
+Line 36: PUNCTUATION -> ;
+Line 36: PUNCTUATION -> }
+Line 39: KEYWORD -> while
+Line 39: PUNCTUATION -> (
+Line 39: IDENTIFIER -> Bcount00 [Length=8]
+Line 39: REL_OP -> <
+Line 39: INTEGER -> 10 [Value=10]
+Line 39: PUNCTUATION -> )
+Line 39: PUNCTUATION -> {
+Line 40: IDENTIFIER -> Btotal15 [Length=8]
+Line 40: ASSIGN_OP -> =
+Line 40: IDENTIFIER -> Btotal15 [Length=8]
+Line 40: ARITH_OP -> +
+Line 40: IDENTIFIER -> Bcount00 [Length=8]
+Line 40: PUNCTUATION -> ;
+Line 41: IDENTIFIER -> Bcount00 [Length=8]
+Line 41: ASSIGN_OP -> =
+Line 41: IDENTIFIER -> Bcount00 [Length=8]
+Line 41: ARITH_OP -> +
+Line 41: INTEGER -> 1 [Value=1]
+Line 41: PUNCTUATION -> ;
+Line 42: PUNCTUATION -> }
+Line 43: KEYWORD -> dohrao@
+Line 43: PUNCTUATION -> (
+Line 43: IDENTIFIER -> Bcount00 [Length=8]
+Line 43: REL_OP -> <
+Line 43: INTEGER -> 5 [Value=5]
+Line 43: PUNCTUATION -> )
+Line 43: PUNCTUATION -> {
+Line 43: IDENTIFIER -> Bcount00 [Length=8]
+Line 43: ASSIGN_OP -> =
+Line 43: IDENTIFIER -> Bcount00 [Length=8]
+Line 43: ARITH_OP -> +
+Line 43: INTEGER -> 1 [Value=1]
+Line 43: PUNCTUATION -> ;
+Line 43: PUNCTUATION -> }
+Line 44: KEYWORD -> for
+Line 44: PUNCTUATION -> (
+Line 44: IDENTIFIER -> Bi11 [Length=4]
+Line 44: ASSIGN_OP -> =
+Line 44: INTEGER -> 0 [Value=0]
+Line 44: PUNCTUATION -> ;
+Line 44: IDENTIFIER -> Bi11 [Length=4]
+Line 44: REL_OP -> <
+Line 44: INTEGER -> 3 [Value=3]
+Line 44: PUNCTUATION -> ;
+Line 44: IDENTIFIER -> Bi11 [Length=4]
+Line 44: ASSIGN_OP -> =
+Line 44: IDENTIFIER -> Bi11 [Length=4]
+Line 44: ARITH_OP -> +
+Line 44: INTEGER -> 1 [Value=1]
+Line 44: PUNCTUATION -> )
+Line 44: PUNCTUATION -> {
+Line 44: KEYWORD -> print
+Line 44: STRING -> "loop" [Length=4]
+Line 44: PUNCTUATION -> ;
+Line 44: PUNCTUATION -> }
+Line 47: IDENTIFIER -> Bcount00 [Length=8]
+Line 47: MULTI_OP -> =>
+Line 47: IDENTIFIER -> Btotal15 [Length=8]
+Line 47: PUNCTUATION -> ;
+Line 48: IDENTIFIER -> Bswap04 [Length=7]
+Line 48: CUSTOM_OP -> <~>
+Line 48: IDENTIFIER -> Bcount00 [Length=8]
+Line 48: PUNCTUATION -> ;
+Line 51: KEYWORD -> bilal$
+Line 51: ASSIGN_OP -> =
+Line 51: INTEGER -> 5 [Value=5]
+Line 51: PUNCTUATION -> ;
+Line 52: KEYWORD -> bilal$
+Line 52: IDENTIFIER -> Bnum05 [Length=6]
+Line 52: ASSIGN_OP -> =
+Line 52: PUNCTUATION -> ;
+Line 54: KEYWORD -> lib_6@
+Line 55: KEYWORD -> khatam

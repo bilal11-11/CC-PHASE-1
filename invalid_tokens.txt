@@ -1,0 +1,75 @@
+Line 2: KEYWORD -> bilal$
+Line 2: ASSIGN_OP -> =
+Line 2: INTEGER -> 1 [Value=1]
+Line 2: PUNCTUATION -> ;
+Line 3: KEYWORD -> bilal$
+Line 3: ASSIGN_OP -> =
+Line 3: INTEGER -> 2 [Value=2]
+Line 3: PUNCTUATION -> ;
+Line 4: KEYWORD -> bilal$
+Line 4: ASSIGN_OP -> =
+Line 4: INTEGER -> 3 [Value=3]
+Line 4: PUNCTUATION -> ;
+Line 5: KEYWORD -> bilal$
+Line 5: IDENTIFIER -> Bnum01 [Length=6]
+Line 5: ASSIGN_OP -> =
+Line 5: PUNCTUATION -> ;
+Line 6: KEYWORD -> bilal$
+Line 6: IDENTIFIER -> Bnum02 [Length=6]
+Line 6: ASSIGN_OP -> =
+Line 6: PUNCTUATION -> ;
+Line 7: KEYWORD -> bilal$
+Line 7: IDENTIFIER -> Bnum03 [Length=6]
+Line 7: ASSIGN_OP -> =
+Line 7: PUNCTUATION -> ;
+Line 8: KEYWORD -> bilal$
+Line 8: IDENTIFIER -> Bnum04 [Length=6]
+Line 8: ASSIGN_OP -> =
+Line 8: PUNCTUATION -> ;
+Line 9: KEYWORD -> bilal$
+Line 9: IDENTIFIER -> Bnum05 [Length=6]
+Line 9: ASSIGN_OP -> =
+Line 9: PUNCTUATION -> ;
+Line 10: KEYWORD -> bilal$
+Line 10: IDENTIFIER -> Bnum06 [Length=6]
+Line 10: ASSIGN_OP -> =
+Line 10: PUNCTUATION -> ;
+Line 11: KEYWORD -> print
+Line 12: KEYWORD -> print
+Line 12: PUNCTUATION -> ;
+Line 13: KEYWORD -> print
+Line 13: PUNCTUATION -> ;
+Line 14: KEYWORD -> bilal$
+Line 14: IDENTIFIER -> Bch09 [Length=5]
+Line 14: ASSIGN_OP -> =
+Line 14: PUNCTUATION -> ;
+Line 15: KEYWORD -> bilal$
+Line 15: IDENTIFIER -> Bch10 [Length=5]
+Line 15: ASSIGN_OP -> =
+Line 15: PUNCTUATION -> ;
+Line 16: KEYWORD -> bilal$
+Line 16: IDENTIFIER -> Bch11 [Length=5]
+Line 16: ASSIGN_OP -> =
+Line 16: PUNCTUATION -> ;
+Line 17: IDENTIFIER -> Bx12 [Length=4]
+Line 17: IDENTIFIER -> Bx13 [Length=4]
+Line 17: PUNCTUATION -> ;
+Line 18: IDENTIFIER -> Bx14 [Length=4]
+Line 18: IDENTIFIER -> Bx15 [Length=4]
+Line 18: PUNCTUATION -> ;
+Line 19: IDENTIFIER -> Bx16 [Length=4]
+Line 19: IDENTIFIER -> Bx17 [Length=4]
+Line 19: PUNCTUATION -> ;
+Line 20: IDENTIFIER -> Bx18 [Length=4]
+Line 20: IDENTIFIER -> Bx19 [Length=4]
+Line 20: PUNCTUATION -> ;
+Line 21: IDENTIFIER -> Bx20 [Length=4]
+Line 21: INTEGER -> 5 [Value=5]
+Line 21: PUNCTUATION -> ;
+Line 22: IDENTIFIER -> Bx21 [Length=4]
+Line 22: IDENTIFIER -> Bx22 [Length=4]
+Line 22: PUNCTUATION -> ;
+Line 23: KEYWORD -> bilal$
+Line 23: ASSIGN_OP -> =
+Line 23: INTEGER -> 1 [Value=1]
+Line 23: PUNCTUATION -> ;

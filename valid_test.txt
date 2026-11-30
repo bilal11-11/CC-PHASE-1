@@ -1,0 +1,55 @@
+## ===== Bilal mini language : valid_test.txt (Phase 1) =====
+// Student: Bilal | roll ends 015 | A=6  N=5  V=2
+// This program is only scanned, never executed.
+
+shuru
+## ---- constants and declarations ----
+roll15# Bceil99 = LIMIT@;
+roll15# Bcirc06 = PIB#;
+bilal$ Bcount00 = 0;
+bilal$ Bmask01 = 0b10110;
+bilal$ Btotal15 = 0b1111;
+bilal$ Bflag02 = haan$;
+bilal$ Bstop03 = nahi$;
+bilal$ Bgrade07 = 'A';
+bilal$ Bnewl08 = '\n';
+bilal$ Bgreet09 = "hello, world\n";
+
+## ---- function-like structures ----
+kaam Bsum01(int Ba01, int Bb02) => int {
+    bilal$ Bres03 = Ba01 + Bb02;   // add the two arguments
+    return Bres03;
+}
+
+kaam Bshow02() => void {
+    print "Tab\there \"quoted\" and back\\slash";
+    print 'x';
+}
+
+## ---- conditional expressions ----
+if (Bcount00 < Bceil99) {
+    Bcount00 = Bcount00 + 1;
+} else {
+    Bcount00 = 0;
+}
+if (Bmask01 < Btotal15) { Bflag02 = nahi$; }
+lalib (Bstop03 < Bflag02) { print "flag ordering"; }
+
+## ---- loops ----
+while (Bcount00 < 10) {
+    Btotal15 = Btotal15 + Bcount00;
+    Bcount00 = Bcount00 + 1;
+}
+dohrao@ (Bcount00 < 5) { Bcount00 = Bcount00 + 1; }
+for (Bi11 = 0; Bi11 < 3; Bi11 = Bi11 + 1) { print "loop"; }
+
+## ---- multi-character and custom operators ----
+Bcount00 => Btotal15;
+Bswap04 <~> Bcount00;
+
+## ---- two intentional lexical errors ----
+bilal$ Bbad7 = 5;
+bilal$ Bnum05 = 0b1021;
+
+lib_6@
+khatam
